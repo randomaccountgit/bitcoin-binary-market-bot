@@ -1,0 +1,3 @@
+Repo Name: bitcoin-binary-market-bot
+Title: Bitcoin Binary Market Bot
+Description: Bitcoin binary market bot for Polymarket. Automated prediction and execution system for 5-min BTC Up/Down markets. Uses ensemble ML with momentum, volume, and orderflow signals.
